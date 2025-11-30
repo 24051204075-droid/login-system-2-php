@@ -1,0 +1,96 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f2f2f2;
+    text-align: center;
+    padding: 10%;
+}
+
+.container {
+    width: 360px;
+    padding: 20px;
+    background: white;
+    margin: 6% auto;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+input {
+    
+    padding: 10px;
+    margin: 8px 0 12px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    width: 30%;
+    text-align: center;
+}
+
+button {
+    width: 30%;
+    padding: 12px;
+    background: #0066ff;
+    border: none;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0052cc;
+}
+
+a {
+    text-decoration: none;
+    color: #0066ff;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.menu {
+    width: 360px;
+    margin: 6% auto;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.menu a {
+    display: block;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    color: #333;
+}
+
+.menu a:last-child {
+    border-bottom: none;
+}
+
+.success {
+    padding: 10px;
+    background: #c7ffd1;
+    border: 1px solid #7cd98b;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+.error {
+    padding: 10px;
+    background: #ffe0e0;
+    border: 1px solid #ff9999;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
